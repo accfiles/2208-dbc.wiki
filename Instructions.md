@@ -18,8 +18,8 @@ From session 4 onward, you will be working on a centralized SQL Server with one 
 1.	Open SSMS.  If already connected to your local instance in SSMS, use the Object Explorer and click New Connection.
 2.	In the Servername box type: DBSERVER-2019 
 3.	Change the Authentication drop-down to SQL Server Authentication.
-4.	In the Login box type the login name provided by the facilitator.
-5.	In the Password box, type the password provided by your facilitator.
+4.	In the Login box type the login name: Team# (1-6)
+5.	In the Password box, type the password: AccPa$$w0rd
 6.	Verify that the Remember password box is checked.
 7.	Click Connect.
 8.	Verify that you are connected to the central SQL Server when working on Breakout Sessions 4-8.
