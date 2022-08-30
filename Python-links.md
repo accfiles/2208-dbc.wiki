@@ -5,3 +5,4 @@
 
 ## Added 8/30/2022:
 * https://lib.accelebrate.com/202208_DBC/setup/05_defining_a_problem.pdf
+* https://lib.accelebrate.com/202208_DBC/setup/Defining%20A%20Problem_2.pdf
